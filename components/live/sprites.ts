@@ -35,6 +35,7 @@ const teamTraits: Record<string, Traits> = {
   Azam: { skin: "#e2b48c", hair: "#1a1616", style: "short", glasses: true, beard: "stubble", coat: "#24398a", inner: "#eef2f7", tie: "#3c6be0", pants: "#1f2b5c", casual: "#3c6be0", beach: "#e2574c" },
   Azizah: { skin: "#f0cba6", hair: "#2b3a63", style: "hijab", glasses: true, coat: "#2b3a63", inner: "#f5f5f5", pants: "#232c4a", casual: "#d97798", beach: "#8fd0f5" },
   Natasha: { skin: "#e8bf98", hair: "#79a7d8", style: "hijab", coat: "#25272f", inner: "#bcd7f2", pants: "#25272f", casual: "#f5b83d", beach: "#a78bfa" },
+  Azizi: { skin: "#c98e62", hair: "#1a1616", style: "side", coat: "#2f3442", inner: "#eef2f7", tie: "#6b2d5c", pants: "#2b2f3a", casual: "#6b2d5c", beach: "#2fa36b" },
 };
 
 const fallbackSkins = ["#f1cfae", "#e2b48c", "#d39a6e", "#b97f56"];
