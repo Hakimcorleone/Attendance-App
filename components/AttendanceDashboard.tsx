@@ -14,6 +14,7 @@ const team = [
   "Azam",
   "Azizah",
   "Natasha",
+  "Azizi",
 ];
 
 const weekdays = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];

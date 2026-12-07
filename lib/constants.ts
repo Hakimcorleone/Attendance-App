@@ -8,6 +8,7 @@ export const TEAM_MEMBERS = [
   'Azam',
   'Azizah',
   'Natasha',
+  'Azizi',
 ] as const;
 
 export const LEAVE_TYPES = ['AL', 'MC', 'EL', 'RL', 'PL', 'ML', 'HL', 'CL', 'Others'] as const;
