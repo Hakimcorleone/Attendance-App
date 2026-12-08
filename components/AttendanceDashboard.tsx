@@ -30,6 +30,7 @@ const avatarMap: Record<string, string> = {
   Azam: "/avatars/azam.png",
   Azizah: "/avatars/azizah.png",
   Natasha: "/avatars/natasha.png",
+  Azizi: "/avatars/azizi.png",
 };
 
 const adminPassword = "1234";
